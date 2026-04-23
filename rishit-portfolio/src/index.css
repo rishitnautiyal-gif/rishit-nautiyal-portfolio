@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #2d5a52;
+  --bg2: #3a6b61;
+  --bg3: #4a7c70;
+  --card: rgba(255,255,255,0.08);
+  --card-hover: rgba(255,255,255,0.14);
+  --card-active: rgba(72,180,160,0.35);
+  --text: #ffffff;
+  --text-muted: rgba(255,255,255,0.75);
+  --accent: #48b4a0;
+  --accent2: #6fcfbd;
+  --nav: #1a3a35;
+  --border: rgba(255,255,255,0.15);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: linear-gradient(160deg, #2d5a52 0%, #3a6b61 40%, #2a6659 70%, #1f4f48 100%);
+  min-height: 100vh;
+  color: var(--text);
+}
+
+section { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 80px 20px 40px; }
+
+.container { max-width: 1100px; width: 100%; margin: 0 auto; }
+
+button { cursor: pointer; font-family: 'DM Sans', sans-serif; }
+
+a { text-decoration: none; color: inherit; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--nav); }
+::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 3px; }
